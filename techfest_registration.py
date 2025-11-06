@@ -60,3 +60,19 @@ if len(duplicates) > 0:
         print(f"- {name}")
 else:
     print("No Duplicates")
+
+print()
+print("==== Summary Report (Participants Each Track) ===")
+
+track_count = {}
+
+for track in TrackList:
+    if track in track_count:
+        track_count[track] += 1
+    else:
+        track_count[track] = 1
+
+for track, count in track_count.items():
+    print(f"{track}: {count}")
+
+
