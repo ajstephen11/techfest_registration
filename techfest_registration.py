@@ -46,4 +46,17 @@ else:
     for wat in Track_Lists:
         print(f"- {wat}")
 
+print()
 
+print("==== List of Possible Duplicates ===")
+
+duplicates = set()
+for name in NameList:
+    if NameList.count(name) > 1:
+        duplicates.add(name)
+
+if len(duplicates) > 0:
+    for name in duplicates:
+        print(f"- {name}")
+else:
+    print("No Duplicates")
