@@ -25,11 +25,25 @@ TrackList = []
 
 for i in range(Participants):
     print(f"Participant {i+1}")
-    NameList.append(input(f"Please Enter Name For Participant : "))
-    TrackList.append(input(f"Please Enter Track For Participant : "))
+    NameList.append(input(f"Please Enter Name For Participant : ").strip().title())
+    TrackList.append(input(f"Please Enter Track For Participant : ").upper().strip().title())
     print()
 
 print("==== Registered Participants ====")
-print()
 for i in range(len(NameList)):
     print(f"{NameList[i]} - {TrackList[i]}")
+
+print()
+
+Track_Lists = set(TrackList)
+
+print("==== Tracks Offered In This Event ====")
+
+if len(Track_Lists) < 2:
+    print("Not Enough Variety Of Tracks")
+else:
+    print("Offered Tracks : ")
+    for wat in Track_Lists:
+        print(f"- {wat}")
+
+
